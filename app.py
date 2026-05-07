@@ -14,6 +14,17 @@ st.set_page_config(
     layout="wide"
 )
 
+st.title("Kid Bank Dashboard")
+
+col1, col2 = st.columns([1, 4])
+
+with col1:
+    if st.button("🔄 Refresh Now"):
+        st.rerun()
+
+with col2:
+    st.caption("Tap to reload the latest updates.")
+
 # -----------------------------
 # GOOGLE SHEET SETTINGS
 # -----------------------------
